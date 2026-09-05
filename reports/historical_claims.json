@@ -1,0 +1,19 @@
+{
+  "status": "owner_supplied_documentation_not_independently_reproduced",
+  "source": "docs/README_SOURCE.md",
+  "training_rows_reported": 58645,
+  "test_rows_reported": 39098,
+  "random_forest": {
+    "roc_auc": 0.9348,
+    "pr_auc": 0.8398,
+    "f1": 0.8003,
+    "brier": 0.0478
+  },
+  "calibrated_random_forest": {
+    "roc_auc": 0.9351,
+    "pr_auc": 0.8392,
+    "brier": 0.0441
+  },
+  "threshold_reported": 0.59,
+  "note": "Original data, model, exact hyperparameters and experiment artifacts were not present. Rebuilt code is not guaranteed to reproduce these values. No Kaggle leaderboard score is claimed."
+}

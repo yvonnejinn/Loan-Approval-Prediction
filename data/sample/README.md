@@ -1,0 +1,1 @@
+Fictional schema/smoke-test data generated with NumPy default_rng(42): 120 training and 30 test rows. Not Kaggle data, not a model benchmark, and not real applicants. Never cite these scores as project performance.
