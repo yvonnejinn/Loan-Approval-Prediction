@@ -32,7 +32,7 @@ data/sample/               虚构离线示例，非竞赛数据
 tests/test_core.py          离线单元测试与集成测试
 reports/                   验证记录与历史证据状态
 HISTORY.md                 实验与文档更新历史
-docs/                      原始说明、面试手册与安装说明
+docs/                      原始说明与安装说明
 ```
 
 ## 安装与测试
@@ -164,4 +164,4 @@ SHAP 图见 `reports/full_boosting_v2/shap_summary.png`。MLflow 集成已实现
 
 当前可复现完整训练及提升树结果。Kaggle 公榜 0.9582 为项目所有者确认的历史成绩，待补充成绩页或提交记录后可升级为仓库内可独立核验的证据。本版本尚未实现 Optuna、SMOTE 对比、公平性评估及 FastAPI 服务，不应将此合成审批标签项目描述为已部署的信用风险或违约预测系统。
 
-详见[附有证据状态说明的面试手册](docs/PROJECT_PORTFOLIO_GUIDE.md)和[部署说明](docs/DEPLOYMENT.md)。
+详见[部署说明](docs/DEPLOYMENT.md)。
