@@ -1,0 +1,16 @@
+{
+  "rows": 58645,
+  "columns": 13,
+  "positive_rate": 0.14238212976383324,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "duplicate_feature_rows": 0,
+  "conflicting_feature_groups": 0,
+  "target_copy_columns": [],
+  "suspicious_post_outcome_columns": [],
+  "removed_id_columns": [
+    "id"
+  ],
+  "unique_columns_for_manual_review": [],
+  "limitation": "Heuristics do not prove causal or temporal availability. Review data provenance."
+}

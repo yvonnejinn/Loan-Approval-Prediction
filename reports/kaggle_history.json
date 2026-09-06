@@ -1,0 +1,9 @@
+{
+  "competition": "playground-series-s4e10",
+  "metric": "roc_auc",
+  "public_leaderboard_score": 0.9582,
+  "status": "confirmed_by_project_owner",
+  "confirmed_date": "2026-09-06",
+  "evidence_note": "The score was explicitly confirmed by the project owner. A Kaggle submission URL or screenshot has not yet been stored in the repository.",
+  "local_oof_score_is_separate": true
+}

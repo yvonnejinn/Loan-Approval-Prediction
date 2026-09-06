@@ -47,13 +47,15 @@ def main():
     p, _ = oof_predict(models[best], X, y, args.folds, args.seed, True, args.inner_folds)
     predictions["calibrated"] = p
     threshold = select_threshold(y, p, args.fp_cost, args.fn_cost)
+    version_names = ["numpy", "pandas", "scikit-learn", "joblib"]
+    version_names += [name for name in ("xgboost", "lightgbm") if name in args.models]
     report = {"protocol": vars(args), "selection_metric": "average_precision",
               "selected_model": best, "models_at_threshold_0.5": reports,
               "calibrated_at_threshold_0.5": metrics(y, p),
               "exploratory_threshold": threshold,
               "exploratory_metrics_at_selected_threshold": metrics(y, p, threshold["threshold"]),
               "dataset_sha256": hashlib.sha256(Path(args.data).read_bytes()).hexdigest(),
-              "versions": {n: importlib.metadata.version(n) for n in ["numpy", "pandas", "scikit-learn", "joblib"]},
+              "versions": {n: importlib.metadata.version(n) for n in version_names},
               "python": platform.python_version(),
               "evidence_scope": "Results describe only the supplied dataset; sample runs are not Kaggle results.",
               "evaluation_caveat": "Preprocessing and calibration are fold-local. Model selection and threshold "
